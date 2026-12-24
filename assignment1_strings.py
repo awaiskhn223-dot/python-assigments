@@ -14,6 +14,8 @@ last_name = last_name.title()
 print(f"Full Name: {first_name} {last_name}")
 
 
+
+
 # Q2: Print total length and length without spaces
 
 # Take sentence from user
@@ -29,3 +31,13 @@ spaces = chars.count(" ")
 without_spaces_count = total_count - spaces
 
 print(f"Total: {total_count}, Without spaces: {without_spaces_count}")
+
+
+
+
+# Q3: Given text = "Saylani Mass IT Training", print the first 7 characters, the last 8 characters, and the whole string reversed using slicing.
+text = "Saylani Mass IT Training"
+
+print(text[:7])
+print(text[16:])
+print(text[::-1])

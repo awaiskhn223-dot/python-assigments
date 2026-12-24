@@ -137,3 +137,46 @@ while i < len(s):
 ans.append(user_name)
 
 print(f"Username: {ans[0]}, Domain: {ans[1]}")
+
+
+
+
+
+
+
+
+#Q 9 Password strength (Hard). Take a password as input. Print Strong if it is at least 8 characters long and has at least one uppercase letter, one lowercase letter and one digit; otherwise print Weak with the reason.
+s = input("enter the password ")
+chars = set(s)
+
+has_uppercase = False
+i = 65
+while i <= 90:
+    if chr(i) in chars:
+        has_uppercase = True
+    i += 1
+
+has_lowercase = False
+i = 97
+while i <= 122:
+    if chr(i) in chars:
+        has_lowercase = True
+    i += 1
+
+has_digit = False
+i = 48
+while i <= 57:
+    if chr(i) in chars:
+        has_digit = True
+    i += 1
+
+if len(s) < 8:
+    print("Weak: less than 8 characters")
+elif has_uppercase == False:
+    print("Weak: no uppercase letter")
+elif has_lowercase == False:
+    print("Weak: no lowercase letter")
+elif has_digit == False:
+    print("Weak: no digit")
+else:
+    print("Strong")

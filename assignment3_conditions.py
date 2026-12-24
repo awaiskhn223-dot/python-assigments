@@ -90,3 +90,26 @@ elif year % 4 == 0 and year % 100 != 0:
     print("Leap year")
 else:
     print("Not a leap year")
+
+
+
+
+
+
+
+
+
+#Q 6. Login system (Medium). Store a username admin and password 1234. Take both as input and print Login successful, Wrong password or User not found.
+
+correct_username = "admin"
+correct_password = "1234"
+
+username = input("Enter user name: ")
+password = input("Enter password: ")
+
+if username != correct_username:
+    print("User not found")
+elif password != correct_password:
+    print("Wrong password")
+else:
+    print("Login successful")

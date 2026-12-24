@@ -115,3 +115,25 @@ msg = msg.strip()
 msg = msg.replace("Java", "Python")
 
 print(msg)
+
+
+
+
+# 8. Email username (Medium). Take an email address as input and print the username (before @) and the domain (after @).
+s = input("enter the email ")
+
+user_name = ""
+ans = []
+i = 0
+
+while i < len(s):
+    if s[i] == "@":
+        ans.append(user_name)
+        user_name = ""
+    else:
+        user_name += s[i]
+    i += 1
+
+ans.append(user_name)
+
+print(f"Username: {ans[0]}, Domain: {ans[1]}")

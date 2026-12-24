@@ -135,3 +135,20 @@ while True:
 
     else:
         print("Invalid choice")
+
+
+
+
+
+
+
+#Q 7. Invert a dictionary (Medium). Swap keys and values of codes = {"PK": "Pakistan", "SA": "Saudi Arabia", "AE": "UAE"}. Output: {'Pakistan': 'PK', 'Saudi Arabia': 'SA', 'UAE': 'AE'}
+
+codes = {"PK": "Pakistan", "SA": "Saudi Arabia", "AE": "UAE"}
+
+dictionary = {}
+for i in codes:
+    value = codes[i]
+    dictionary[value] = i
+
+print(dictionary)

@@ -137,3 +137,24 @@ count = 1
 for item in ans:
     print(f"{count}. {item}")
     count += 1
+
+
+
+
+
+
+
+
+
+#Q 8. Common elements (Medium). Given a = [1, 2, 3, 4, 5] and b = [4, 5, 6, 7], print a list of the elements found in both.
+a = [1, 2, 3, 4, 5]
+b = [4, 5, 6, 7]
+
+set_a = set(a)
+ans = []
+
+for i in b:
+    if i in set_a:
+        ans.append(i)
+
+print(ans)

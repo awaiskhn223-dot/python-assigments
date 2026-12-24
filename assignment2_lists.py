@@ -34,3 +34,20 @@ for i in marks:
         lowest = i
 
 print(f"Total: {total}, Average: {average:.2f}, Highest: {highest}, Lowest: {lowest}")
+
+
+
+#Q 3. Even and odd split (Easy). Given nums = [12, 7, 33, 40, 18, 5, 21], create two new lists, one with even numbers and one with odd numbers, and print both.
+nums = [12, 7, 33, 40, 18, 5, 21]
+
+even = []
+odd = []
+
+for i in nums:
+    if i % 2 == 0:
+        even.append(i)
+    else:
+        odd.append(i)
+
+print(even)
+print(odd)

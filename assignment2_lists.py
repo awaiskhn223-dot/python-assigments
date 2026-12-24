@@ -9,3 +9,28 @@ fruits.insert(1, "apple")
 
 print(fruits)
 print(len(fruits))
+
+
+
+
+
+# Q  2. Sum and average (Easy). Given marks = [78, 85, 62, 90, 71], print the total, the average (2 decimal places), the highest and the lowest mark.
+marks = [78, 85, 62, 90, 71]
+
+total = 0
+for i in marks:
+    total += i
+
+average = total / len(marks)
+
+highest = -1
+for i in marks:
+    if i > highest:
+        highest = i
+
+lowest = marks[0]
+for i in marks:
+    if i < lowest:
+        lowest = i
+
+print(f"Total: {total}, Average: {average:.2f}, Highest: {highest}, Lowest: {lowest}")

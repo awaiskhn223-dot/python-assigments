@@ -92,3 +92,28 @@ for i in items:
         seen.add(i)
 
 print(ans)
+
+
+
+
+
+
+
+
+
+
+
+#Q 6. Second largest (Medium). Find the second largest number in [45, 12, 89, 67, 89, 23] without using sort().
+nums = [45, 12, 89, 67, 89, 23]
+
+largest = nums[0]
+for i in nums:
+    if i > largest:
+        largest = i
+
+second_largest = -1
+for i in nums:
+    if i != largest and i > second_largest:
+        second_largest = i
+
+print(f"Second largest: {second_largest}")

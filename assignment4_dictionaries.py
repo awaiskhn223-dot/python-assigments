@@ -29,3 +29,21 @@ print(student)
 person = {"name": "Ali", "age": 22}
 
 print(person.get("email", "Not available"))
+
+
+
+
+
+
+#Q 3. Loop through items (Easy). Given prices = {"apple": 250, "banana": 120, "mango": 300}, print each fruit and its price in the format apple: Rs. 250.
+
+prices = {"apple": 250, "banana": 120, "mango": 300}
+
+for i in prices:
+    price = prices[i]
+    s = ""
+    s += i
+    s += ": "
+    s += "Rs. "
+    s += str(price)
+    print(s)

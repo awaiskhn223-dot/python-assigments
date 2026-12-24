@@ -178,3 +178,31 @@ uppercase_names = [name.upper() for name in names]
 print(squares)
 print(divisible_by_7)
 print(uppercase_names)
+
+
+
+
+
+
+
+# 10. Nested list (Hard). Given students = [["Ali", 85], ["Sara", 92], ["Usman", 78], ["Ayesha", 95]],
+# print each student's name and marks, then print the name of the topper and the class average.
+# Output: Topper: Ayesha (95), Class average: 87.5
+
+students = [["Ali", 85], ["Sara", 92], ["Usman", 78], ["Ayesha", 95]]
+
+sum = 0
+highest = 0
+s = ""
+
+for i in range(len(students)):
+    name = students[i][0]
+    marks = students[i][1]
+    print(name, marks)
+    sum += marks
+    if highest < marks:
+        s = name
+        highest = marks
+
+average = sum / len(students)
+print(f"Topper: {s} ({highest}), Class average: {average}")

@@ -70,3 +70,25 @@ while i >= 0:
     i -= 1
 
 print(rev)
+
+
+
+
+
+
+
+
+
+
+# Q 5. Remove duplicates (Medium). Given items = [3, 5, 3, 8, 5, 9, 1, 8], make a new list with duplicates removed while keeping the original order.
+items = [3, 5, 3, 8, 5, 9, 1, 8]
+
+ans = []
+seen = set()
+
+for i in items:
+    if i not in seen:
+        ans.append(i)
+        seen.add(i)
+
+print(ans)

@@ -41,3 +41,20 @@ text = "Saylani Mass IT Training"
 print(text[:7])
 print(text[16:])
 print(text[::-1])
+
+
+
+
+# 4. Vowel counter (Medium). Take a word as input and count how many vowels (a, e, i, o, u) it has. It should work for both upper and lower case.
+s = input("enter the word ")
+s = s.lower()
+
+i = 0
+count = 0
+
+while i < len(s):
+    if s[i] == "a" or s[i] == "e" or s[i] == "i" or s[i] == "o" or s[i] == "u":
+        count += 1
+    i += 1
+
+print("Vowels:", count)

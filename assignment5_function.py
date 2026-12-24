@@ -48,3 +48,38 @@ def is_prime(n):
 for n in range(1, 51):
     if is_prime(n):
         print(n)
+
+
+
+
+
+
+
+
+
+
+#Q 4. List statistics (Medium). Write get_stats(numbers) that returns
+# the minimum, maximum and average of a list as three values.
+# Call it and unpack the result.
+# get_stats([10, 20, 30, 40]) -> (10, 40, 25.0)
+
+def get_stats(numbers):
+    mini = numbers[0]
+    maxi = numbers[0]
+    total = 0
+
+    for i in numbers:
+        if mini > i:
+            mini = i
+        if maxi < i:
+            maxi = i
+        total = total + i
+
+    average = total / len(numbers)
+    return mini, maxi, average
+
+minimum, maximum, average = get_stats([10, 20, 30, 40])
+
+print(minimum)
+print(maximum)
+print(average)

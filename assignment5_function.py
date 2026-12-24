@@ -116,7 +116,7 @@ print(convert(212, "F"))
 
 
 
-# 6. String utility (Medium). Write count_vowels(text) and
+# Q 6. String utility (Medium). Write count_vowels(text) and
 # reverse_words(sentence). The second should reverse the order
 # of words, not letters.
 # reverse_words("I love Python") -> "Python love I"
@@ -141,3 +141,41 @@ def reverse_words(sentence):
 
 print(count_vowels("I love Python"))
 print(reverse_words("I love Python"))
+
+
+
+
+
+
+
+
+
+
+# 7. Grade report (Hard). Write calculate_grade(marks) that returns
+# a grade using the rules from Assignment 3, Q4. Then write
+# report(students) that takes a dictionary of names and marks and
+# prints each student's name, marks and grade, followed by the
+# number of students who passed (50 or above).
+
+def calculate_grade(marks):
+    if marks < 0 or marks > 100:
+        return "Invalid marks"
+
+    grades = {90: "A+", 80: "A", 70: "B", 60: "C", 50: "D", 0: "Fail"}
+
+    for number in grades:
+        if marks >= number:
+            return grades[number]
+
+def report(students):
+    passed = 0
+    for name in students:
+        marks = students[name]
+        grade = calculate_grade(marks)
+        print(name, marks, grade)
+        if marks >= 50:
+            passed = passed + 1
+    print("Passed:", passed)
+
+students = {"Ali": 85, "Sara": 40, "Ahmed": 70}
+report(students)

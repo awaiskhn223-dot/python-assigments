@@ -144,3 +144,29 @@ while number_hundreds > 0:
 bill += remainder * cost
 
 print("Total bill: Rs.", bill)
+
+
+
+
+
+
+
+
+
+
+
+
+# Q 8. Triangle type (Hard). Take three side lengths as input. First check whether they can form a triangle (the sum of any two sides must be greater than the third). If they can, print Equilateral, Isosceles or Scalene.
+
+a = int(input("Enter side a: "))
+b = int(input("Enter side b: "))
+c = int(input("Enter side c: "))
+
+if a + b <= c or a + c <= b or b + c <= a:
+    print("Not a triangle")
+elif a == b == c:
+    print("Equilateral")
+elif a == b or b == c or a == c:
+    print("Isosceles")
+else:
+    print("Scalene")

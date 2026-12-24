@@ -152,3 +152,28 @@ for i in codes:
     dictionary[value] = i
 
 print(dictionary)
+
+
+
+
+
+
+
+
+#Q  8. Merge marks (Medium). Merge term1 = {"Math": 80, "English": 70} and term2 = {"Math": 90, "Science": 85}. Where a subject appears in both, keep the sum of both terms. Output: {'Math': 170, 'English': 70, 'Science': 85}
+
+term1 = {"Math": 80, "English": 70}
+term2 = {"Math": 90, "Science": 85}
+
+dictionary = {}
+
+for i in term1:
+    price = term2.get(i, 0)
+    price_item1 = term1[i]
+    dictionary[i] = price + price_item1
+
+for i in term2:
+    if i not in dictionary:
+        dictionary[i] = term2[i]
+
+print(dictionary)

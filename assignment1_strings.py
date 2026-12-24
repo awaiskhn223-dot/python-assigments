@@ -58,3 +58,27 @@ while i < len(s):
     i += 1
 
 print("Vowels:", count)
+
+
+
+
+
+
+#Q 5 Palindrome check (Medium). Take a word as input and print whether it is a palindrome. Ignore case.
+s = input("enter the word to check palindrome or not ")
+word = s.lower()
+
+i = 0
+j = len(word) - 1
+check = True
+
+while i < j:
+    if word[i] != word[j]:
+        check = False
+    i += 1
+    j -= 1
+
+if check == False:
+    print(f"{s} is not a palindrome")
+else:
+    print(f"{s} is a palindrome")

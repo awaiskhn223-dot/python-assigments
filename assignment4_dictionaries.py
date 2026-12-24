@@ -67,3 +67,23 @@ for i in prices:
     total += price * frequency
 
 print("Total: Rs.", total)
+
+
+
+
+
+
+
+# Q  5. Word frequency (Medium). Take a sentence as input and build a dictionary that counts how many times each word appears. Input: the cat and the dog and the bird Output: {'the': 3, 'cat': 1, 'and': 2, 'dog': 1, 'bird': 1}
+
+sentence = input("Enter sentence: ")
+words = sentence.split()
+
+dictionary = {}
+for word in words:
+    if word not in dictionary:
+        dictionary[word] = 1
+    else:
+        dictionary[word] += 1
+
+print(dictionary)

@@ -177,3 +177,45 @@ for i in term2:
         dictionary[i] = term2[i]
 
 print(dictionary)
+
+
+
+
+
+
+
+
+#Q 9. Nested dictionary (Hard). Given the data below, print each student's average, the student with the highest average, and every student who scored below 60 in any subject.
+# students = {
+#     "Ali": {"Math": 85, "English": 78, "Science": 92},
+#     "Sara": {"Math": 95, "English": 88, "Science": 90},
+#     "Usman": {"Math": 55, "English": 70, "Science": 65},
+# }
+
+students = {
+    "Ali": {"Math": 85, "English": 78, "Science": 92},
+    "Sara": {"Math": 95, "English": 88, "Science": 90},
+    "Usman": {"Math": 55, "English": 70, "Science": 65},
+}
+
+dictionary = {}
+ans = set()
+highest = 0
+highest_student = ""
+
+for i in students:
+    total = 0
+    for j in students[i]:
+        marks = students[i][j]
+        total += marks
+        if marks < 60:
+            ans.add(i)
+    average = total / len(students[i])
+    dictionary[i] = average
+    if highest < average:
+        highest = average
+        highest_student = i
+
+print(dictionary)
+print("Highest:", highest_student, highest)
+print("Below 60:", ans)

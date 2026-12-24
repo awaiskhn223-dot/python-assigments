@@ -23,3 +23,27 @@ if num % 2 == 0:
     print("Even")
 else:
     print("Odd")
+
+
+
+
+
+
+
+
+# 3. Largest of three (Easy). Take three numbers as input and print the largest without using max().
+# Input: 12, 45, 30
+# Output: Largest: 45
+
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+c = int(input("Enter third number: "))
+
+if a >= b and a >= c:
+    largest = a
+elif b >= a and b >= c:
+    largest = b
+else:
+    largest = c
+
+print("Largest:", largest)

@@ -180,3 +180,34 @@ elif has_digit == False:
     print("Weak: no digit")
 else:
     print("Strong")
+
+
+
+
+
+
+
+
+
+# 10. Character frequency (Hard). Take a word as input and print how many times each character appears, without printing any character twice.
+s = input("enter the word to count frequency ")
+
+dictionary = {}
+for i in s:
+    if i not in dictionary:
+        dictionary[i] = 1
+    else:
+        dictionary[i] += 1
+
+chars = set()
+ans = ""
+for i in s:
+    if i not in chars:
+        if ans != "":
+            ans += ", "
+        ans += i
+        ans += ": "
+        ans += str(dictionary[i])
+        chars.add(i)
+
+print(ans)

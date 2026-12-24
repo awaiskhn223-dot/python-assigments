@@ -72,3 +72,21 @@ elif marks >= 50:
     print("D")
 else:
     print("Fail")
+
+
+
+
+
+
+
+# Q 5. Leap year (Medium). Take a year as input and print whether it is a leap year. A year is a leap year if it is divisible by 4 and not by 100, or if it is divisible by 400.
+# Input: 1900 -> Not a leap year ; Input: 2024 -> Leap year
+
+year = int(input("Enter year: "))
+
+if year % 400 == 0:
+    print("Leap year")
+elif year % 4 == 0 and year % 100 != 0:
+    print("Leap year")
+else:
+    print("Not a leap year")

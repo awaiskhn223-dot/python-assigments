@@ -83,3 +83,29 @@ minimum, maximum, average = get_stats([10, 20, 30, 40])
 print(minimum)
 print(maximum)
 print(average)
+
+
+
+
+
+#Q5. Temperature converter (Medium). Write celsius_to_fahrenheit(c)
+# and fahrenheit_to_celsius(f). Then write convert(value, unit)
+# that calls the right function based on unit ("C" or "F").
+# convert(100, "C") -> 212.0
+
+def celsius_to_fahrenheit(c):
+    f = c * 9 / 5 + 32
+    return f
+
+def fahrenheit_to_celsius(f):
+    c = (f - 32) * 5 / 9
+    return c
+
+def convert(value, unit):
+    if unit == "C":
+        return celsius_to_fahrenheit(value)
+    elif unit == "F":
+        return fahrenheit_to_celsius(value)
+
+print(convert(100, "C"))
+print(convert(212, "F"))

@@ -4,3 +4,23 @@ def greet(name, city="Islamabad"):
 
 print(greet("Awais"))
 print(greet("Awais", "Peshawar"))
+
+
+
+
+#Q2. Area calculator (Easy). Write rectangle_area(length, width) and
+# circle_area(radius) that return the area.
+# Round the circle area to 2 decimal places.
+# circle_area(7) -> 153.94
+
+def rectangle_area(length, width):
+    area = length * width
+    return area
+
+def circle_area(radius):
+    area = 3.1416 * radius * radius
+    rounded_area = round(area, 2)
+    return rounded_area
+
+print(rectangle_area(5, 4))
+print(circle_area(7))

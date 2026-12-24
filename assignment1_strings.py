@@ -82,3 +82,24 @@ if check == False:
     print(f"{s} is not a palindrome")
 else:
     print(f"{s} is a palindrome")
+
+
+
+
+
+# Q6. Word counter (Medium). Take a sentence as input and print how many words it contains, and the longest word.
+# Input: I am learning Python programming
+# Output: Words: 5, Longest: programming
+
+sentence = input("Enter sentence: ")
+words = sentence.split()
+
+i = 0
+s = ""
+
+while i < len(words):
+    if len(words[i]) > len(s):
+        s = words[i]
+    i += 1
+
+print(f"Words: {len(words)}, Longest: {s}")

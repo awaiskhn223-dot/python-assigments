@@ -113,3 +113,34 @@ elif password != correct_password:
     print("Wrong password")
 else:
     print("Login successful")
+
+
+
+
+
+
+
+
+
+# Q 7. Electricity bill (Medium). Take units consumed as input. Charge Rs. 10 per unit for the first 100 units, Rs. 15 per unit for the next 100, and Rs. 20 per unit above 200. Print the total bill.
+# Input: 250 -> Output: Total bill: Rs. 3500
+
+units = int(input("Enter units: "))
+
+number_hundreds = units // 100
+remainder = units % 100
+
+cost = 10
+bill = 0
+
+while number_hundreds > 0:
+    bill += 100 * cost
+    
+    if cost < 20:
+        cost += 5
+        
+    number_hundreds -= 1
+
+bill += remainder * cost
+
+print("Total bill: Rs.", bill)

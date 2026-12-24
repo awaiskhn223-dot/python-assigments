@@ -103,3 +103,15 @@ while i < len(words):
     i += 1
 
 print(f"Words: {len(words)}, Longest: {s}")
+
+
+
+
+
+# Q7: Replace and clean (Easy). Given msg = " I love Java. Java is great! ", remove the extra spaces at both ends and replace every Java with Python.
+msg = " I love Java. Java is great! "
+
+msg = msg.strip()
+msg = msg.replace("Java", "Python")
+
+print(msg)

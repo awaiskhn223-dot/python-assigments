@@ -87,3 +87,51 @@ for word in words:
         dictionary[word] += 1
 
 print(dictionary)
+
+
+
+
+
+
+
+
+
+# Q6. Phone book (Medium). Build a menu-driven phone book with options: 1 Add contact, 2 Search contact, 3 Delete contact, 4 Show all, 5 Exit. Keep running until the user picks Exit.
+
+phonebook = {}
+
+while True:
+    print("1 Add contact")
+    print("2 Search contact")
+    print("3 Delete contact")
+    print("4 Show all")
+    print("5 Exit")
+
+    choice = input("Enter choice: ")
+
+    if choice == "1":
+        name = input("Enter name: ")
+        number = input("Enter number: ")
+        phonebook[name] = number
+        print("Contact added")
+
+    elif choice == "2":
+        name = input("Enter name to search: ")
+        print(phonebook.get(name, "Not found"))
+
+    elif choice == "3":
+        name = input("Enter name to delete: ")
+        if name in phonebook:
+            del phonebook[name]
+            print("Contact deleted")
+        else:
+            print("Not found")
+
+    elif choice == "4":
+        print(phonebook)
+
+    elif choice == "5":
+        break
+
+    else:
+        print("Invalid choice")

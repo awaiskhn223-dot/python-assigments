@@ -24,3 +24,27 @@ def circle_area(radius):
 
 print(rectangle_area(5, 4))
 print(circle_area(7))
+
+
+
+
+
+
+# 3. Prime check (Medium). Write is_prime(n) that returns True or False.
+# Use it to print all prime numbers between 1 and 50.
+
+def is_prime(n):
+    if n < 2:
+        return False
+
+    count = 2
+    while count < n:
+        if n % count == 0:
+            return False
+        count = count + 1
+
+    return True
+
+for n in range(1, 51):
+    if is_prime(n):
+        print(n)

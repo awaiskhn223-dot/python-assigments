@@ -158,3 +158,23 @@ for i in b:
         ans.append(i)
 
 print(ans)
+
+
+
+
+
+
+# Q 9. List comprehension (Medium). Using list comprehensions only, create: 
+# the squares of 1 to 10; the numbers from 1 to 50 divisible by 7; 
+# and the uppercase version of ["ali", "sara", "ahmed"].
+
+squares = [i * i for i in range(1, 11)]
+
+divisible_by_7 = [i for i in range(1, 51) if i % 7 == 0]
+
+names = ["ali", "sara", "ahmed"]
+uppercase_names = [name.upper() for name in names]
+
+print(squares)
+print(divisible_by_7)
+print(uppercase_names)

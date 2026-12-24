@@ -47,3 +47,23 @@ for i in prices:
     s += "Rs. "
     s += str(price)
     print(s)
+
+
+
+
+
+
+
+
+#Q 4. Total bill (Medium). Using the prices dictionary above and cart = {"apple": 2, "mango": 3} (item and quantity), calculate and print the total bill. Output: Total: Rs. 1400
+
+prices = {"apple": 250, "banana": 120, "mango": 300}
+cart = {"apple": 2, "mango": 3}
+
+total = 0
+for i in prices:
+    price = prices[i]
+    frequency = cart.get(i, 0)
+    total += price * frequency
+
+print("Total: Rs.", total)

@@ -51,3 +51,22 @@ for i in nums:
 
 print(even)
 print(odd)
+
+
+
+
+
+
+
+
+# Q 4. Manual reverse (Medium). Reverse [1, 2, 3, 4, 5] using a loop. Do not use reverse() or [::-1].
+nums = [1, 2, 3, 4, 5]
+
+rev = []
+i = len(nums) - 1
+
+while i >= 0:
+    rev.append(nums[i])
+    i -= 1
+
+print(rev)

@@ -109,3 +109,35 @@ def convert(value, unit):
 
 print(convert(100, "C"))
 print(convert(212, "F"))
+
+
+
+
+
+
+
+# 6. String utility (Medium). Write count_vowels(text) and
+# reverse_words(sentence). The second should reverse the order
+# of words, not letters.
+# reverse_words("I love Python") -> "Python love I"
+
+def count_vowels(text):
+    count = 0
+    for letter in text.lower():
+        if letter == "a" or letter == "e" or letter == "i" or letter == "o" or letter == "u":
+            count = count + 1
+    return count
+
+def reverse_words(sentence):
+    words = sentence.split()
+    reversed_words = []
+    i = len(words) - 1
+    while i >= 0:
+        temp = words[i]
+        reversed_words.append(temp)
+        i = i - 1
+    result = " ".join(reversed_words)
+    return result
+
+print(count_vowels("I love Python"))
+print(reverse_words("I love Python"))

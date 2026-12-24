@@ -117,3 +117,23 @@ for i in nums:
         second_largest = i
 
 print(f"Second largest: {second_largest}")
+
+
+
+
+
+
+
+#Q 7. Shopping list (Medium). Start with an empty list. Keep taking item names as input until the user types done, then print the items numbered.
+ans = []
+
+while True:
+    item = input("Enter item name: ")
+    if item == "done":
+        break
+    ans.append(item)
+
+count = 1
+for item in ans:
+    print(f"{count}. {item}")
+    count += 1
